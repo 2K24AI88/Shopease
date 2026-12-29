@@ -1,16 +1,22 @@
-# shopease
+# ShopEase
 
-A new Flutter project.
+A shopping app built with Flutter as the final project for my
+Mobile App Development course. Built with AI assistance.
 
-## Getting Started
+## Features
+- Sign up and log in
+- Browse products by category
+- Product details, cart and wishlist
+- Checkout and order history
 
-This project is a starting point for a Flutter application.
+## Tools
+Flutter, Dart, SharedPreferences
 
-A few resources to get you started if this is your first Flutter project:
+## How to run
+1. Install Flutter.
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Limitations
+This is a demo. It has no server, data is saved only on the device,
+and passwords are not encrypted. Do not use a real password.
